@@ -8,14 +8,30 @@ on
 :
 
 Copy path
-0
-:
+
 push
+:
 
 Copy path
-1
+
+branches
 :
+1 mục
+
+Copy path
 workflow_dispatch
+:
+null
+
+Copy path
+
+permissions
+:
+
+Copy path
+contents
+:
+read
 
 Copy path
 
